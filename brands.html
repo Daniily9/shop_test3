@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLE — Бренди</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="sticker-bg"></div>
+
+<div class="site-wrap">
+  <header>
+    <a href="index.html" class="logo">SO<span>L</span>E</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li><a href="brands.html" class="nav-active" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li><a href="news.html" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li><a href="about.html" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher">
+        <span class="theme-icon-wrap" aria-hidden="true">
+          <span class="theme-icon-outside theme-icon-outside--sun">
+            <img class="theme-icon" src="sun.png" alt="Sun" width="45">
+          </span>
+          <span class="theme-icon-outside theme-icon-outside--moon">
+            <img class="theme-icon" src="moon_2.png" alt="Moon" width="45">
+          </span>
+        </span>
+        <label class="theme-toggle" title="Toggle theme">
+          <input type="checkbox" id="theme-toggle-input" class="theme-toggle__input" aria-label="Toggle dark mode">
+          <span class="theme-toggle__track">
+            <span class="theme-toggle__thumb"></span>
+          </span>
+        </label>
+      </div>
+      <button id="cart-btn" class="cart-btn">
+        <span class="cart-icon"><img class="cart-icon-img" src="card.png" alt=""></span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+      <button id="burger-btn" class="burger-btn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-nav-dialog">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog">
+    <div class="mobile-nav-backdrop"></div>
+    <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+      <div class="mobile-nav__header">
+        <div class="mobile-nav__logo">SO<span>L</span>E</div>
+        <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Закрити меню">✕</button>
+      </div>
+      <ul class="mobile-nav__list">
+        <li class="mobile-nav__item"><a href="index.html" class="mobile-nav__link" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li class="mobile-nav__item"><a href="brands.html" class="mobile-nav__link" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li class="mobile-nav__item"><a href="news.html" class="mobile-nav__link" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li class="mobile-nav__item"><a href="about.html" class="mobile-nav__link" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+      <div class="mobile-nav__footer">
+        <span class="mobile-nav__copy" data-uk="© 2026 SOLE" data-en="© 2026 SOLE">© 2026 SOLE</span>
+      </div>
+    </nav>
+  </dialog>
+
+  <!-- КОШИК -->
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2 data-uk="Кошик" data-en="Cart">Кошик</h2>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <p class="cart-empty" data-uk="Кошик пуст" data-en="Cart is empty">Кошик пуст</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span data-uk="Загальна сума:" data-en="Total:">Загальна сума:</span>
+        <span id="cart-sum" class="cart-sum">0 ₴</span>
+      </div>
+      <button class="cart-checkout-btn" data-uk="Оформити замовлення" data-en="Checkout">Оформити замовлення</button>
+    </div>
+  </div>
+  <div id="cart-overlay" class="cart-overlay"></div>
+
+  <!-- PAGE HERO -->
+  <section class="hero">
+    <div class="hero-tag" data-uk="Партнери" data-en="Partners">Партнери</div>
+    <h1 class="hero-h1"><span data-uk="НАШІ" data-en="OUR">НАШІ</span> <em data-uk="БРЕНДИ" data-en="BRANDS">БРЕНДИ</em></h1>
+    <p class="page-hero__sub" data-uk="Ми співпрацюємо тільки з найкращими виробниками спортивного взуття у світі" data-en="We partner only with the world's finest athletic footwear manufacturers">Ми співпрацюємо тільки з найкращими виробниками спортивного взуття у світі</p>
+  </section>
+
+  <!-- BRANDS GRID -->
+  <div class="section-label" data-uk="Усі бренди" data-en="All brands">Усі бренди</div>
+
+  <div class="product-grid">
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="nike1.png" alt="Nike" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Nike</div>
+        <div class="brand-card__country" data-uk="США · з 1964" data-en="USA · since 1964">США · з 1964</div>
+        <p class="brand-card__desc" data-uk="Найбільший у світі виробник спортивного одягу та взуття. Культові серії Air Max, Air Force 1 та Jordan змінили індустрію назавжди." data-en="The world's largest athletic apparel and footwear manufacturer. The iconic Air Max, Air Force 1, and Jordan lines changed the industry forever.">Найбільший у світі виробник спортивного одягу та взуття. Культові серії Air Max, Air Force 1 та Jordan змінили індустрію назавжди.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Running</span>
+          <span class="brand-tag">Lifestyle</span>
+          <span class="brand-tag">Basketball</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="adidas.png" alt="Adidas" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Adidas</div>
+        <div class="brand-card__country" data-uk="Німеччина · з 1949" data-en="Germany · since 1949">Німеччина · з 1949</div>
+        <p class="brand-card__desc" data-uk="Три смуги, які підкорили планету. Від класичного Stan Smith до революційного Ultraboost — Adidas поєднує спорт і вуличний стиль." data-en="Three stripes that conquered the planet. From the classic Stan Smith to the revolutionary Ultraboost — Adidas blends sport and street style.">Три смуги, які підкорили планету. Від класичного Stan Smith до революційного Ultraboost — Adidas поєднує спорт і вуличний стиль.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Running</span>
+          <span class="brand-tag">Originals</span>
+          <span class="brand-tag">Football</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="jordan.png" alt="Jordan" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Jordan Brand</div>
+        <div class="brand-card__country" data-uk="США · з 1984" data-en="USA · since 1984">США · з 1984</div>
+        <p class="brand-card__desc" data-uk="Народжений з легенди Майкла Джордана. Air Jordan 1 — перше взуття, заборонене NBA, яке стало символом баскетбольної культури." data-en="Born from the legend of Michael Jordan. The Air Jordan 1 — the first shoe banned by the NBA — became a symbol of basketball culture.">Народжений з легенди Майкла Джордана. Air Jordan 1 — перше взуття, заборонене NBA, яке стало символом баскетбольної культури.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Basketball</span>
+          <span class="brand-tag">Lifestyle</span>
+          <span class="brand-tag">Retro</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="New_Balance.png" alt="New Balance" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">New Balance</div>
+        <div class="brand-card__country" data-uk="США · з 1906" data-en="USA · since 1906">США · з 1906</div>
+        <p class="brand-card__desc" data-uk="120 років досвіду у виробництві взуття. Культові моделі 574 та 990 стали символом комфорту та автентичності без зайвого шуму." data-en="120 years of footwear expertise. The iconic 574 and 990 models became symbols of comfort and authenticity without the hype.">120 років досвіду у виробництві взуття. Культові моделі 574 та 990 стали символом комфорту та автентичності без зайвого шуму.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Running</span>
+          <span class="brand-tag">Lifestyle</span>
+          <span class="brand-tag">Made in USA</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="converse.png" alt="Converse" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Converse</div>
+        <div class="brand-card__country" data-uk="США · з 1908" data-en="USA · since 1908">США · з 1908</div>
+        <p class="brand-card__desc" data-uk="Chuck Taylor All Star — найпродаваніше взуття в історії. Від баскетбольних майданчиків до рок-сцен — Converse поза часом і трендами." data-en="Chuck Taylor All Star — the best-selling shoe in history. From basketball courts to rock stages — Converse is beyond time and trends.">Chuck Taylor All Star — найпродаваніше взуття в історії. Від баскетбольних майданчиків до рок-сцен — Converse поза часом і трендами.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Lifestyle</span>
+          <span class="brand-tag">Classic</span>
+          <span class="brand-tag">Skate</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="Asics.png" alt="Asics" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Asics</div>
+        <div class="brand-card__country" data-uk="Японія · з 1949" data-en="Japan · since 1949">Японія · з 1949</div>
+        <p class="brand-card__desc" data-uk='Назва — абревіатура з латини: "Anima Sana In Corpore Sano". Японська точність і технологія GEL роблять Asics беззаперечним лідером у бігу.' data-en='The name is a Latin acronym: "Anima Sana In Corpore Sano". Japanese precision and GEL technology make Asics the undisputed leader in running.'>Назва — абревіатура з латини: "Anima Sana In Corpore Sano". Японська точність і технологія GEL роблять Asics беззаперечним лідером у бігу.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Running</span>
+          <span class="brand-tag">Performance</span>
+          <span class="brand-tag">Training</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="puma.png" alt="Puma" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Puma</div>
+        <div class="brand-card__country" data-uk="Німеччина · з 1948" data-en="Germany · since 1948">Німеччина · з 1948</div>
+        <p class="brand-card__desc" data-uk="Заснований братом Адольфа Дасслера. Puma балансує між спортивною функціональністю і вуличною модою — від футболу до подіуму." data-en="Founded by the brother of Adolf Dassler. Puma balances between athletic performance and street fashion — from football to the runway.">Заснований братом Адольфа Дасслера. Puma балансує між спортивною функціональністю і вуличною модою — від футболу до подіуму.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Football</span>
+          <span class="brand-tag">Lifestyle</span>
+          <span class="brand-tag">Motorsport</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+    <div class="brand-card">
+      <div class="brand-card__logo-wrap">
+        <img src="Reebok.png" alt="Reebok" class="brand-card__logo">
+      </div>
+      <div class="brand-card__body">
+        <div class="brand-card__name">Reebok</div>
+        <div class="brand-card__country" data-uk="Великобританія · з 1958" data-en="UK · since 1958">Великобританія · з 1958</div>
+        <p class="brand-card__desc" data-uk="Піонер аеробіки 80-х та вуличного стилю 90-х. Classic Leather і Freestyle — ікони, які переживають нове народження в сучасній моді." data-en="Pioneer of 80s aerobics and 90s street style. Classic Leather and Freestyle — icons experiencing a renaissance in contemporary fashion.">Піонер аеробіки 80-х та вуличного стилю 90-х. Classic Leather і Freestyle — ікони, які переживають нове народження в сучасній моді.</p>
+        <div class="brand-card__tags">
+          <span class="brand-tag">Classic</span>
+          <span class="brand-tag">Fitness</span>
+          <span class="brand-tag">Street</span>
+        </div>
+        <a href="index.html" class="brand-card__btn" data-uk="Дивитись колекцію" data-en="View collection">Дивитись колекцію</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BRAND STATS -->
+  <section class="brand-stats">
+    <div class="brand-stats__inner">
+      <div class="brand-stat">
+        <div class="brand-stat__num">8</div>
+        <div class="brand-stat__label" data-uk="Преміум бренди" data-en="Premium brands">Преміум бренди</div>
+      </div>
+      <div class="brand-stat">
+        <div class="brand-stat__num">120+</div>
+        <div class="brand-stat__label" data-uk="Років історії" data-en="Years of history">Років історії</div>
+      </div>
+      <div class="brand-stat">
+        <div class="brand-stat__num">500+</div>
+        <div class="brand-stat__label" data-uk="Моделей у каталозі" data-en="Models in catalog">Моделей у каталозі</div>
+      </div>
+      <div class="brand-stat">
+        <div class="brand-stat__num">100%</div>
+        <div class="brand-stat__label" data-uk="Оригінальна продукція" data-en="Authentic products">Оригінальна продукція</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">SO<span>L</span>E</div>
+    <div class="footer-copy1" data-uk="© 2026 SOLE. Всі права захищені." data-en="© 2026 SOLE. All rights reserved.">© 2026 SOLE. Всі права захищені.</div>
+    <div class="footer-lang">
+      <span class="footer-lang-label" data-uk="Мова:" data-en="Language:">Мова:</span>
+      <div class="custom-select" id="lang-dropdown" role="listbox" aria-label="Language">
+        <button class="custom-select__trigger" aria-haspopup="listbox" aria-expanded="false">
+          <span class="custom-select__text">Українська</span>
+          <svg class="custom-select__arrow" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="custom-select__list" role="listbox">
+          <li class="custom-select__option active" data-value="uk" role="option" aria-selected="true"><span>Українська</span></li>
+          <li class="custom-select__option" data-value="en" role="option" aria-selected="false"><span>English</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copy2" data-uk="© 2026 SOLE. Всі права захищені." data-en="© 2026 SOLE. All rights reserved.">© 2026 SOLE. Всі права захищені.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

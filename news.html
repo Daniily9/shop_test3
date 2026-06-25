@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLE — Новинки</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="sticker-bg"></div>
+
+<div class="site-wrap">
+  <header>
+    <a href="index.html" class="logo">SO<span>L</span>E</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li><a href="brands.html" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li><a href="news.html" class="nav-active" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li><a href="about.html" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher">
+        <span class="theme-icon-wrap" aria-hidden="true">
+          <span class="theme-icon-outside theme-icon-outside--sun">
+            <img class="theme-icon" src="sun.png" alt="Sun" width="45">
+          </span>
+          <span class="theme-icon-outside theme-icon-outside--moon">
+            <img class="theme-icon" src="moon_2.png" alt="Moon" width="45">
+          </span>
+        </span>
+        <label class="theme-toggle" title="Toggle theme">
+          <input type="checkbox" id="theme-toggle-input" class="theme-toggle__input" aria-label="Toggle dark mode">
+          <span class="theme-toggle__track">
+            <span class="theme-toggle__thumb"></span>
+          </span>
+        </label>
+      </div>
+      <button id="cart-btn" class="cart-btn">
+        <span class="cart-icon"><img class="cart-icon-img" src="card.png" alt=""></span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+      <button id="burger-btn" class="burger-btn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-nav-dialog">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog">
+    <div class="mobile-nav-backdrop"></div>
+    <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+      <div class="mobile-nav__header">
+        <div class="mobile-nav__logo">SO<span>L</span>E</div>
+        <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Закрити меню">✕</button>
+      </div>
+      <ul class="mobile-nav__list">
+        <li class="mobile-nav__item"><a href="index.html" class="mobile-nav__link" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li class="mobile-nav__item"><a href="brands.html" class="mobile-nav__link" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li class="mobile-nav__item"><a href="news.html" class="mobile-nav__link" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li class="mobile-nav__item"><a href="about.html" class="mobile-nav__link" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+      <div class="mobile-nav__footer">
+        <span class="mobile-nav__copy" data-uk="© 2026 SOLE" data-en="© 2026 SOLE">© 2026 SOLE</span>
+      </div>
+    </nav>
+  </dialog>
+
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2 data-uk="Кошик" data-en="Cart">Кошик</h2>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <p class="cart-empty" data-uk="Кошик пуст" data-en="Cart is empty">Кошик пуст</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span data-uk="Загальна сума:" data-en="Total:">Загальна сума:</span>
+        <span id="cart-sum" class="cart-sum">0 ₴</span>
+      </div>
+      <button class="cart-checkout-btn" data-uk="Оформити замовлення" data-en="Checkout">Оформити замовлення</button>
+    </div>
+  </div>
+  <div id="cart-overlay" class="cart-overlay"></div>
+
+  <!-- PAGE HERO -->
+  <section class="hero">
+    <div class="hero-tag" data-uk="2026 Сезон" data-en="2026 Season">2026 Сезон</div>
+    <h1 class="hero-h1"><span data-uk="СВІЖІ" data-en="FRESH">СВІЖІ</span> <em data-uk="НАДХОДЖЕННЯ" data-en="ARRIVALS">НАДХОДЖЕННЯ</em></h1>
+    <p class="page-hero__sub" data-uk="Найгарячіші релізи сезону — нові колекції від топових брендів та ексклюзивні лімітовані серії" data-en="The hottest releases of the season — new collections from top brands and exclusive limited series">Найгарячіші релізи сезону — нові колекції від топових брендів та ексклюзивні лімітовані серії</p>
+  </section>
+
+  <!-- FEATURED DROP -->
+  <div class="section-label" data-uk="Головний реліз" data-en="Featured drop">Головний реліз</div>
+
+  <div class="news-featured">
+    <div class="news-featured__img-wrap">
+      <img src="Air_Jordan_1_Retro_High.png" alt="Air Jordan 1" class="news-featured__img">
+      <div class="news-featured__badge" data-uk="Новинка" data-en="New">Новинка</div>
+    </div>
+    <div class="news-featured__info">
+      <div class="news-featured__meta">
+        <span class="news-featured__brand">Jordan Brand</span>
+        <span class="news-featured__date" data-uk="Червень 2026" data-en="June 2026">Червень 2026</span>
+      </div>
+      <h2 class="news-featured__title" data-uk="Air Jordan 1 Retro High OG «Skyblue»" data-en="Air Jordan 1 Retro High OG «Skyblue»">Air Jordan 1 Retro High OG «Skyblue»</h2>
+      <p class="news-featured__desc" data-uk="Повернення легенди у небесно-блакитному кольорі. Лімітована серія, натхненна оригінальними кольорами 1985 року. Преміальна шкіра, класична підошва Nike Air — і жоден піксель не змінено." data-en="The legend returns in sky blue. A limited series inspired by the original 1985 colorways. Premium leather, the classic Nike Air sole — not a single pixel changed.">Повернення легенди у небесно-блакитному кольорі. Лімітована серія, натхненна оригінальними кольорами 1985 року. Преміальна шкіра, класична підошва Nike Air — і жоден піксель не змінено.</p>
+      <div class="news-featured__price">6 499 ₴</div>
+      <a href="index.html" class="news-featured__btn" data-uk="До каталогу" data-en="Go to catalog">До каталогу</a>
+    </div>
+  </div>
+
+  <!-- NEWS GRID -->
+  <div class="section-label" data-uk="Всі новинки" data-en="All new arrivals">Всі новинки</div>
+
+  <div class="news-grid">
+
+    <article class="news-card">
+      <div class="news-card__img-wrap" style="background: linear-gradient(135deg,#e8f5e9,#6F979C);">
+        <img src="ASICS_GEL-KAYANO_30_green.png" alt="Asics Gel-Kayano 30" class="news-card__img">
+        <span class="news-card__badge" data-uk="Новинка" data-en="New">Новинка</span>
+      </div>
+      <div class="news-card__body">
+        <div class="news-card__meta">
+          <span class="news-card__brand">Asics</span>
+          <span class="news-card__date" data-uk="Травень 2026" data-en="May 2026">Травень 2026</span>
+        </div>
+        <h3 class="news-card__title">Gel-Kayano 30</h3>
+        <p class="news-card__desc" data-uk="30-те покоління легендарної бігової серії. Нова геометрія підошви FF BLAST PLUS для ще кращої амортизації та стабільності." data-en="The 30th generation of the legendary running series. New FF BLAST PLUS sole geometry for even better cushioning and stability.">30-те покоління легендарної бігової серії. Нова геометрія підошви FF BLAST PLUS для ще кращої амортизації та стабільності.</p>
+        <div class="news-card__footer">
+          <span class="news-card__price">4 750 ₴</span>
+          <a href="index.html" class="news-card__link" data-uk="Детальніше" data-en="Details">Детальніше</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="news-card">
+      <div class="news-card__img-wrap" style="background: linear-gradient(135deg,#f5f5f5,#e0e0e0);">
+        <img src="adidas-sl-72-og-blue.png" alt="Adidas SL 72" class="news-card__img">
+        <span class="news-card__badge" data-uk="Новинка" data-en="New">Новинка</span>
+      </div>
+      <div class="news-card__body">
+        <div class="news-card__meta">
+          <span class="news-card__brand">Adidas</span>
+          <span class="news-card__date" data-uk="Квітень 2026" data-en="April 2026">Квітень 2026</span>
+        </div>
+        <h3 class="news-card__title">SL 72 OG</h3>
+        <p class="news-card__desc" data-uk="Відроджена ікона 1972 року. Оригінальний силует бігової моделі Мюнхенської Олімпіади повертається у трьох свіжих кольорах." data-en="A revived icon from 1972. The original silhouette of the Munich Olympic running shoe returns in three fresh colorways.">Відроджена ікона 1972 року. Оригінальний силует бігової моделі Мюнхенської Олімпіади повертається у трьох свіжих кольорах.</p>
+        <div class="news-card__footer">
+          <span class="news-card__price">3 900 ₴</span>
+          <a href="index.html" class="news-card__link" data-uk="Детальніше" data-en="Details">Детальніше</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="news-card">
+      <div class="news-card__img-wrap" style="background: linear-gradient(135deg,#fff,#18344C);">
+        <img src="UA_hovr_phantom_blue.png" alt="Under Armour HOVR" class="news-card__img">
+        <span class="news-card__badge news-card__badge--hot" data-uk="Хіт" data-en="Hot">Хіт</span>
+      </div>
+      <div class="news-card__body">
+        <div class="news-card__meta">
+          <span class="news-card__brand">Under Armour</span>
+          <span class="news-card__date" data-uk="Березень 2026" data-en="March 2026">Березень 2026</span>
+        </div>
+        <h3 class="news-card__title">HOVR Phantom 3</h3>
+        <p class="news-card__desc" data-uk="Нульова гравітація у кожному кроці. Технологія HOVR забезпечує максимальне повернення енергії, а UA MapMyRun відстежує кожен рух." data-en="Zero gravity in every step. HOVR technology provides maximum energy return, while UA MapMyRun tracks every movement.">Нульова гравітація у кожному кроці. Технологія HOVR забезпечує максимальне повернення енергії, а UA MapMyRun відстежує кожен рух.</p>
+        <div class="news-card__footer">
+          <span class="news-card__price">5 200 ₴</span>
+          <a href="index.html" class="news-card__link" data-uk="Детальніше" data-en="Details">Детальніше</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="news-card">
+      <div class="news-card__img-wrap" style="background: linear-gradient(135deg,#f3e5f5,#c0c0c0);">
+        <img src="reebok_grey.png" alt="Reebok Classic" class="news-card__img">
+        <span class="news-card__badge" data-uk="Новинка" data-en="New">Новинка</span>
+      </div>
+      <div class="news-card__body">
+        <div class="news-card__meta">
+          <span class="news-card__brand">Reebok</span>
+          <span class="news-card__date" data-uk="Лютий 2026" data-en="February 2026">Лютий 2026</span>
+        </div>
+        <h3 class="news-card__title">Classic Leather Legacy</h3>
+        <p class="news-card__desc" data-uk="Сучасна реінтерпретація класики 1983 року. М'яка натуральна шкіра, оновлена підошва EVA та три ексклюзивні кольорові варіанти." data-en="A modern reinterpretation of the 1983 classic. Soft genuine leather, updated EVA sole and three exclusive colorways.">Сучасна реінтерпретація класики 1983 року. М'яка натуральна шкіра, оновлена підошва EVA та три ексклюзивні кольорові варіанти.</p>
+        <div class="news-card__footer">
+          <span class="news-card__price">2 800 ₴</span>
+          <a href="index.html" class="news-card__link" data-uk="Детальніше" data-en="Details">Детальніше</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="news-card">
+      <div class="news-card__img-wrap" style="background: linear-gradient(135deg,#eef2ff,#dde6ff);">
+        <img src="ad_blue.png" alt="Adidas Ultraboost" class="news-card__img">
+        <span class="news-card__badge news-card__badge--sale" data-uk="Sale" data-en="Sale">Sale</span>
+      </div>
+      <div class="news-card__body">
+        <div class="news-card__meta">
+          <span class="news-card__brand">Adidas</span>
+          <span class="news-card__date" data-uk="Січень 2026" data-en="January 2026">Січень 2026</span>
+        </div>
+        <h3 class="news-card__title">Ultraboost 22</h3>
+        <p class="news-card__desc" data-uk="Технологія BOOST поглинає удар і повертає енергію з кожним кроком. Ідеальна пара для повсякденного бігу та активного відпочинку." data-en="BOOST technology absorbs impact and returns energy with every step. The perfect pair for everyday running and active leisure.">Технологія BOOST поглинає удар і повертає енергію з кожним кроком. Ідеальна пара для повсякденного бігу та активного відпочинку.</p>
+        <div class="news-card__footer">
+          <span class="news-card__price">5 800 ₴</span>
+          <a href="index.html" class="news-card__link" data-uk="Детальніше" data-en="Details">Детальніше</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="news-card">
+      <div class="news-card__img-wrap" style="background: linear-gradient(135deg,#fff,#00002E);">
+        <img src="Air_Jordan_1_Retro_High_black.png" alt="Air Jordan 1 Black" class="news-card__img">
+        <span class="news-card__badge news-card__badge--limited" data-uk="Limited" data-en="Limited">Limited</span>
+      </div>
+      <div class="news-card__body">
+        <div class="news-card__meta">
+          <span class="news-card__brand">Jordan Brand</span>
+          <span class="news-card__date" data-uk="Грудень 2025" data-en="December 2025">Грудень 2025</span>
+        </div>
+        <h3 class="news-card__title">Air Jordan 1 Retro High «Midnight»</h3>
+        <p class="news-card__desc" data-uk="Темно-синє небо опівночі перетворилося на культовий силует. Лімітовані 500 пар для України — тільки у SOLE." data-en="The dark midnight sky transformed into an iconic silhouette. Limited 500 pairs for Ukraine — exclusively at SOLE.">Темно-синє небо опівночі перетворилося на культовий силует. Лімітовані 500 пар для України — тільки у SOLE.</p>
+        <div class="news-card__footer">
+          <span class="news-card__price">6 499 ₴</span>
+          <a href="index.html" class="news-card__link" data-uk="Детальніше" data-en="Details">Детальніше</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter__inner">
+      <div class="newsletter__text">
+        <div class="newsletter__tag" data-uk="Першими дізнавайтесь" data-en="Be the first to know">Першими дізнавайтесь</div>
+        <h2 class="newsletter__title" data-uk="Підпишись на дропи" data-en="Subscribe to drops">Підпишись на дропи</h2>
+        <p class="newsletter__desc" data-uk="Отримуй сповіщення про нові надходження, ексклюзивні релізи та знижки першим" data-en="Get notifications about new arrivals, exclusive releases and discounts first">Отримуй сповіщення про нові надходження, ексклюзивні релізи та знижки першим</p>
+      </div>
+      <div class="newsletter__form">
+        <input type="email" class="newsletter__input" placeholder="your@email.com" aria-label="Email">
+        <button class="newsletter__btn" data-uk="Підписатись" data-en="Subscribe">Підписатись</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">SO<span>L</span>E</div>
+    <div class="footer-copy1" data-uk="© 2026 SOLE. Всі права захищені." data-en="© 2026 SOLE. All rights reserved.">© 2026 SOLE. Всі права захищені.</div>
+    <div class="footer-lang">
+      <span class="footer-lang-label" data-uk="Мова:" data-en="Language:">Мова:</span>
+      <div class="custom-select" id="lang-dropdown" role="listbox" aria-label="Language">
+        <button class="custom-select__trigger" aria-haspopup="listbox" aria-expanded="false">
+          <span class="custom-select__text">Українська</span>
+          <svg class="custom-select__arrow" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="custom-select__list" role="listbox">
+          <li class="custom-select__option active" data-value="uk" role="option" aria-selected="true"><span>Українська</span></li>
+          <li class="custom-select__option" data-value="en" role="option" aria-selected="false"><span>English</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copy2" data-uk="© 2026 SOLE. Всі права захищені." data-en="© 2026 SOLE. All rights reserved.">© 2026 SOLE. Всі права захищені.</div>
+</footer>
+
+<script src="script.js"></script>
+<script src="pages.js"></script>
+</body>
+</html>

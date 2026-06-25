@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLE — Про нас</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div id="sticker-bg"></div>
+
+<div class="site-wrap">
+  <header>
+    <a href="index.html" class="logo">SO<span>L</span>E</a>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li><a href="brands.html" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li><a href="news.html" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li><a href="about.html" class="nav-active" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher">
+        <span class="theme-icon-wrap" aria-hidden="true">
+          <span class="theme-icon-outside theme-icon-outside--sun">
+            <img class="theme-icon" src="sun.png" alt="Sun" width="45">
+          </span>
+          <span class="theme-icon-outside theme-icon-outside--moon">
+            <img class="theme-icon" src="moon_2.png" alt="Moon" width="45">
+          </span>
+        </span>
+        <label class="theme-toggle" title="Toggle theme">
+          <input type="checkbox" id="theme-toggle-input" class="theme-toggle__input" aria-label="Toggle dark mode">
+          <span class="theme-toggle__track">
+            <span class="theme-toggle__thumb"></span>
+          </span>
+        </label>
+      </div>
+      <button id="cart-btn" class="cart-btn">
+        <span class="cart-icon"><img class="cart-icon-img" src="card.png" alt=""></span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+      <button id="burger-btn" class="burger-btn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-nav-dialog">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog">
+    <div class="mobile-nav-backdrop"></div>
+    <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+      <div class="mobile-nav__header">
+        <div class="mobile-nav__logo">SO<span>L</span>E</div>
+        <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Закрити меню">✕</button>
+      </div>
+      <ul class="mobile-nav__list">
+        <li class="mobile-nav__item"><a href="index.html" class="mobile-nav__link" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li class="mobile-nav__item"><a href="brands.html" class="mobile-nav__link" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li class="mobile-nav__item"><a href="news.html" class="mobile-nav__link" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li class="mobile-nav__item"><a href="about.html" class="mobile-nav__link" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+      <div class="mobile-nav__footer">
+        <span class="mobile-nav__copy" data-uk="© 2026 SOLE" data-en="© 2026 SOLE">© 2026 SOLE</span>
+      </div>
+    </nav>
+  </dialog>
+
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2 data-uk="Кошик" data-en="Cart">Кошик</h2>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <p class="cart-empty" data-uk="Кошик пуст" data-en="Cart is empty">Кошик пуст</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span data-uk="Загальна сума:" data-en="Total:">Загальна сума:</span>
+        <span id="cart-sum" class="cart-sum">0 ₴</span>
+      </div>
+      <button class="cart-checkout-btn" data-uk="Оформити замовлення" data-en="Checkout">Оформити замовлення</button>
+    </div>
+  </div>
+  <div id="cart-overlay" class="cart-overlay"></div>
+
+  <!-- PAGE HERO -->
+  <section class="hero">
+    <div class="hero-tag" data-uk="Наша історія" data-en="Our story">Наша історія</div>
+    <h1 class="hero-h1"><span data-uk="МИ — ЦЕ" data-en="WE ARE">МИ — ЦЕ</span> <em data-uk="SOLE" data-en="SOLE">SOLE</em></h1>
+    <p class="page-hero__sub" data-uk="Магазин для тих, хто розуміє, що взуття — це не просто аксесуар, а мова, якою ти говориш зі світом" data-en="A store for those who understand that shoes are not just an accessory, but the language in which you speak to the world">Магазин для тих, хто розуміє, що взуття — це не просто аксесуар, а мова, якою ти говориш зі світом</p>
+  </section>
+
+  <!-- MISSION -->
+  <section class="about-mission">
+    <div class="about-mission__inner">
+      <div class="about-mission__text">
+        <div class="section-label" data-uk="Місія" data-en="Mission">Місія</div>
+        <h2 class="about-mission__title" data-uk="Кожен крок — це твоя заява" data-en="Every step is your statement">Кожен крок — це твоя заява</h2>
+        <p data-uk="SOLE — це не просто магазин взуття. Це простір, де культура, спорт і стиль перетинаються. Ми відбираємо тільки ті пари, за якими стоїть справжня історія: від наукових лабораторій Asics до вуличних баскетбольних майданчиків Бронкса, де народився Jordan Brand." data-en="SOLE is not just a shoe store. It's a space where culture, sport, and style intersect. We only select pairs with a real story behind them: from Asics research labs to the street basketball courts of the Bronx where Jordan Brand was born.">SOLE — це не просто магазин взуття. Це простір, де культура, спорт і стиль перетинаються. Ми відбираємо тільки ті пари, за якими стоїть справжня історія: від наукових лабораторій Asics до вуличних баскетбольних майданчиків Бронкса, де народився Jordan Brand.</p>
+        <p data-uk="Ми проти фейків, проти масовості заради масовості, проти байдужих полиць. Кожна модель у нашому каталозі — це усвідомлений вибір." data-en="We are against fakes, against mass production for its own sake, against indifferent shelves. Every model in our catalog is a conscious choice.">Ми проти фейків, проти масовості заради масовості, проти байдужих полиць. Кожна модель у нашому каталозі — це усвідомлений вибір.</p>
+      </div>
+      <div class="about-mission__visual">
+        <div class="about-mission__quote">
+          <span class="about-mission__quote-mark">"</span>
+          <blockquote data-uk="Взуття — це єдина річ, яка залишає слід скрізь, де ти був" data-en="Shoes are the only thing that leaves a trace everywhere you've been">Взуття — це єдина річ, яка залишає слід скрізь, де ти був</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <div class="section-label" data-uk="Наші цінності" data-en="Our values">Наші цінності</div>
+
+  <div class="about-values">
+    <div class="about-value">
+      <div class="about-value__icon">✦</div>
+      <h3 class="about-value__title" data-uk="Автентичність" data-en="Authenticity">Автентичність</h3>
+      <p class="about-value__desc" data-uk="100% оригінальна продукція прямо від офіційних дистриб'юторів. Ніяких підробок, ніяких сумнівних каналів." data-en="100% original products directly from official distributors. No fakes, no questionable channels.">100% оригінальна продукція прямо від офіційних дистриб'юторів. Ніяких підробок, ніяких сумнівних каналів.</p>
+    </div>
+    <div class="about-value">
+      <div class="about-value__icon">◈</div>
+      <h3 class="about-value__title" data-uk="Знання" data-en="Knowledge">Знання</h3>
+      <p class="about-value__desc" data-uk="Наша команда — це сніккерхеди з 10+ роками досвіду. Ми знаємо кожну модель, кожну технологію і кожну легенду за ними." data-en="Our team are sneakerheads with 10+ years of experience. We know every model, every technology and every legend behind them.">Наша команда — це сніккерхеди з 10+ роками досвіду. Ми знаємо кожну модель, кожну технологію і кожну легенду за ними.</p>
+    </div>
+    <div class="about-value">
+      <div class="about-value__icon">◉</div>
+      <h3 class="about-value__title" data-uk="Спільнота" data-en="Community">Спільнота</h3>
+      <p class="about-value__desc" data-uk="SOLE — місце зустрічі для тих, хто поважає культуру взуття. Ми організовуємо ексклюзивні заходи, дропи та зустрічі колекціонерів." data-en="SOLE is a meeting place for those who respect sneaker culture. We organize exclusive events, drops, and collector meetups.">SOLE — місце зустрічі для тих, хто поважає культуру взуття. Ми організовуємо ексклюзивні заходи, дропи та зустрічі колекціонерів.</p>
+    </div>
+    <div class="about-value">
+      <div class="about-value__icon">▲</div>
+      <h3 class="about-value__title" data-uk="Прозорість" data-en="Transparency">Прозорість</h3>
+      <p class="about-value__desc" data-uk="Ціни без прихованих доплат. Сертифікати автентичності для кожної пари. Чесна комунікація з першого до останнього кроку." data-en="Prices without hidden fees. Authenticity certificates for every pair. Honest communication from first to last step.">Ціни без прихованих доплат. Сертифікати автентичності для кожної пари. Чесна комунікація з першого до останнього кроку.</p>
+    </div>
+  </div>
+
+  <!-- TEAM -->
+  <div class="section-label" data-uk="Команда" data-en="Team">Команда</div>
+
+  <div class="team-grid">
+
+    <div class="team-card">
+      <div class="team-card__avatar" style="background: linear-gradient(135deg, #ff3c00, #ff6b35);">
+        <span class="team-card__initials">ДК</span>
+      </div>
+      <div class="team-card__info">
+        <div class="team-card__name" data-uk="Данило Ковальчук" data-en="Danylo Kovalchuk">Данило Ковальчук</div>
+        <div class="team-card__role" data-uk="Засновник та CEO" data-en="Founder & CEO">Засновник та CEO</div>
+        <p class="team-card__bio" data-uk="Колекціонер кросівок з 2011 року. Понад 400 пар в особистій колекції. Вірить, що правильна пара взуття може змінити настрій на весь день." data-en="Sneaker collector since 2011. Over 400 pairs in his personal collection. Believes the right pair of shoes can change your mood for the whole day.">Колекціонер кросівок з 2011 року. Понад 400 пар в особистій колекції. Вірить, що правильна пара взуття може змінити настрій на весь день.</p>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-card__avatar" style="background: linear-gradient(135deg, #1a237e, #3f51b5);">
+        <span class="team-card__initials">ОМ</span>
+      </div>
+      <div class="team-card__info">
+        <div class="team-card__name" data-uk="Олена Мартиненко" data-en="Olena Martynenko">Олена Мартиненко</div>
+        <div class="team-card__role" data-uk="Head of Buying" data-en="Head of Buying">Head of Buying</div>
+        <p class="team-card__bio" data-uk="Відповідає за відбір колекцій та партнерства з брендами. Щороку відвідує Bread & Butter, Sneakercon та Paris Fashion Week для пошуку найсвіжіших трендів." data-en="Responsible for collection curation and brand partnerships. Annually attends Bread & Butter, Sneakercon and Paris Fashion Week scouting the freshest trends.">Відповідає за відбір колекцій та партнерства з брендами. Щороку відвідує Bread & Butter, Sneakercon та Paris Fashion Week для пошуку найсвіжіших трендів.</p>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-card__avatar" style="background: linear-gradient(135deg, #1b5e20, #4caf50);">
+        <span class="team-card__initials">МС</span>
+      </div>
+      <div class="team-card__info">
+        <div class="team-card__name" data-uk="Максим Сидоренко" data-en="Maksym Sydorenko">Максим Сидоренко</div>
+        <div class="team-card__role" data-uk="Community Manager" data-en="Community Manager">Community Manager</div>
+        <p class="team-card__bio" data-uk="Організовує ексклюзивні заходи SOLE та веде спільноту в соцмережах. Марафонець і великий фанат технологій бігового взуття." data-en="Organizes exclusive SOLE events and manages the social media community. Marathon runner and a huge fan of running shoe technology.">Організовує ексклюзивні заходи SOLE та веде спільноту в соцмережах. Марафонець і великий фанат технологій бігового взуття.</p>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <div class="team-card__avatar" style="background: linear-gradient(135deg, #4a148c, #7b1fa2);">
+        <span class="team-card__initials">АП</span>
+      </div>
+      <div class="team-card__info">
+        <div class="team-card__name" data-uk="Аліна Петренко" data-en="Alina Petrenko">Аліна Петренко</div>
+        <div class="team-card__role" data-uk="Creative Director" data-en="Creative Director">Creative Director</div>
+        <p class="team-card__bio" data-uk="Відповідає за візуальний стиль SOLE. Графічний дизайнер з 8-річним стажем, яка поєднує вуличну естетику з мінімалістичним підходом до бренду." data-en="Responsible for SOLE's visual identity. Graphic designer with 8 years of experience, combining street aesthetics with a minimalist approach to branding.">Відповідає за візуальний стиль SOLE. Графічний дизайнер з 8-річним стажем, яка поєднує вуличну естетику з мінімалістичним підходом до бренду.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="section-label" data-uk="Наш шлях" data-en="Our journey">Наш шлях</div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-item__year">2019</div>
+      <div class="timeline-item__content">
+        <h4 class="timeline-item__title" data-uk="Перший крок" data-en="First step">Перший крок</h4>
+        <p data-uk="SOLE відкриває перший офлайн-шоурум у Києві на 40 кв.м. і 80 парах в асортименті." data-en="SOLE opens its first offline showroom in Kyiv with 40 sq.m. and 80 pairs in stock.">SOLE відкриває перший офлайн-шоурум у Києві на 40 кв.м. і 80 парах в асортименті.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-item__year">2021</div>
+      <div class="timeline-item__content">
+        <h4 class="timeline-item__title" data-uk="Онлайн" data-en="Online">Онлайн</h4>
+        <p data-uk="Запуск інтернет-магазину. Перший місяць — 500 замовлень. Доставка по всій Україні за 1–2 дні." data-en="Online store launch. First month — 500 orders. Delivery across Ukraine in 1–2 days.">Запуск інтернет-магазину. Перший місяць — 500 замовлень. Доставка по всій Україні за 1–2 дні.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-item__year">2023</div>
+      <div class="timeline-item__content">
+        <h4 class="timeline-item__title" data-uk="Офіційний партнер" data-en="Official partner">Офіційний партнер</h4>
+        <p data-uk="SOLE отримує статус офіційного авторизованого ритейлера Nike, Adidas та Jordan Brand в Україні." data-en="SOLE becomes an official authorized retailer of Nike, Adidas and Jordan Brand in Ukraine.">SOLE отримує статус офіційного авторизованого ритейлера Nike, Adidas та Jordan Brand в Україні.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-item__year">2026</div>
+      <div class="timeline-item__content">
+        <h4 class="timeline-item__title" data-uk="Сьогодні" data-en="Today">Сьогодні</h4>
+        <p data-uk="8 брендів, 500+ моделей, 50 000+ задоволених клієнтів. І це тільки початок." data-en="8 brands, 500+ models, 50,000+ satisfied customers. And this is only the beginning.">8 брендів, 500+ моделей, 50 000+ задоволених клієнтів. І це тільки початок.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">SO<span>L</span>E</div>
+    <div class="footer-copy1" data-uk="© 2026 SOLE. Всі права захищені." data-en="© 2026 SOLE. All rights reserved.">© 2026 SOLE. Всі права захищені.</div>
+    <div class="footer-lang">
+      <span class="footer-lang-label" data-uk="Мова:" data-en="Language:">Мова:</span>
+      <div class="custom-select" id="lang-dropdown" role="listbox" aria-label="Language">
+        <button class="custom-select__trigger" aria-haspopup="listbox" aria-expanded="false">
+          <span class="custom-select__text">Українська</span>
+          <svg class="custom-select__arrow" width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <ul class="custom-select__list" role="listbox">
+          <li class="custom-select__option active" data-value="uk" role="option" aria-selected="true"><span>Українська</span></li>
+          <li class="custom-select__option" data-value="en" role="option" aria-selected="false"><span>English</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copy2" data-uk="© 2026 SOLE. Всі права захищені." data-en="© 2026 SOLE. All rights reserved.">© 2026 SOLE. Всі права захищені.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
